@@ -16,7 +16,7 @@ Results include modeled price impact and trading charges. We selected the strate
 
 ### December 2026
 
-The three-market simulation returned **−$218,857.50** for December 1–15. That includes −$129,168.62 for SPP Long + Short.
+The three-market simulation returned **−$218,907.94** for December 1–15. That includes −$129,168.62 for SPP Long + Short.
 
 ERCOT PTP Long + Short lost **$156,351** from December 1–25. Only the first 15 days enter the combined result. [Calculation details](methodology.md#december-observations)
 
@@ -55,7 +55,7 @@ Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost 
 | [PJM UTC](https://github.com/jameskim247/pjm-utc-track-record/blob/main/README.md) | 2026-12-17 | [Brief](https://github.com/jameskim247/pjm-utc-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-utc-track-record/blob/main/methodology.md) |
 | [CAISO](https://github.com/jameskim247/caiso-paper-track-record/blob/main/README.md) | 2026-12-25 | [Brief](https://github.com/jameskim247/caiso-paper-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/caiso-paper-track-record/blob/main/methodology.md) |
 | [MISO](https://github.com/jameskim247/miso-track-record/blob/main/README.md) | 2026-12-18 | [Brief](https://github.com/jameskim247/miso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/miso-track-record/blob/main/methodology.md) |
-| [ISO-NE](https://github.com/jameskim247/isone-track-record/blob/main/README.md) | 2026-12-17 | [Brief](https://github.com/jameskim247/isone-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/isone-track-record/blob/main/methodology.md) |
+| [ISO-NE](https://github.com/jameskim247/isone-track-record/blob/main/README.md) | 2026-12-20 | [Brief](https://github.com/jameskim247/isone-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/isone-track-record/blob/main/methodology.md) |
 | [NYISO](https://github.com/jameskim247/nyiso-track-record/blob/main/README.md) | 2026-12-25 | [Brief](https://github.com/jameskim247/nyiso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/nyiso-track-record/blob/main/methodology.md) |
 
 ## Hosting a strategy or portfolio

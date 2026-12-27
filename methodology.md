@@ -8,11 +8,11 @@
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
-The latest shared window runs from January 1, 2023 through December 15, 2026. The simulated total was **$36,213,279.74** over 1,445 days.
+The latest shared window runs from January 1, 2023 through December 15, 2026. The simulated total was **$36,213,229.30** over 1,445 days.
 
 | Measure | Calculation | Result |
 |:---|:---|---:|
-| Annualized trading P&L | Total P&L × 365 ÷ 1,445 | $9,147,299.03 |
+| Annualized trading P&L | Total P&L × 365 ÷ 1,445 | $9,147,286.29 |
 | Annualized trading ROC | Annualized trading P&L ÷ $9,436,855.92 | 96.93% |
 | Maximum drawdown | Largest decline from a prior peak ÷ $9,436,855.92 | −4.54% |
 
@@ -23,13 +23,13 @@ The latest shared window runs from January 1, 2023 through December 15, 2026. Th
 | PJM Virtual Balanced + UTC Balanced | $2,631,464.41 |
 | **Total** | **$9,436,855.92** |
 
-The largest decline from a previous peak, including an opening peak of zero, was $428,202.84. Each account has separate funding and uses its own peak operating cash, subject to a $1 million planning floor, plus twice its maximum trading drawdown. Funding uses only the common window. The full-period requirement would only be known afterward.
+The largest decline from a previous peak, including an opening peak of zero, was $428,252.68. Each account has separate funding and uses its own peak operating cash, subject to a $1 million planning floor, plus twice its maximum trading drawdown. Funding uses only the common window. The full-period requirement would only be known afterward.
 
 PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Balanced and UTC Balanced. We check the two filing categories separately. A host would need to confirm its own limits. The December 11, 2024 replay removes a terminated pricing node and restores prices for the other affected orders.
 
 ## December observations
 
-December 1–15 adds 15 simulated days. The joint PJM account earned $53,823.52 after estimated charges. Its monthly administration uses the latest available November schedule. SPP Long + Short lost $129,168.62 after charges from the December 25 reports. SPP Short alone lost $123,132.52 and is excluded from the combined calculation. The SPP model clears separate strategy curves together. Opposing bids can require separate filing arrangements.
+December 1–15 adds 15 simulated days. The joint PJM account earned $53,773.08 after estimated charges. The December replay restores the seven prior daily price ranges used for each UTC hour and corrects three node identifiers. Both PJM strategies were cleared together again. Monthly administration uses the November schedule. SPP Long + Short lost $129,168.62 after charges from the December 25 reports. SPP Short alone lost $123,132.52 and is excluded from the combined calculation. The SPP model clears separate strategy curves together. Opposing bids can require separate filing arrangements.
 
 ERCOT PTP Long + Short lost $156,351 over December 1–25. December 16–25 is outside the combined period. The simulation uses reconstructed orders, with incomplete evidence of the original publication times.
 
