@@ -8,30 +8,30 @@
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
-The latest shared window runs from January 1, 2023 through December 15, 2026. The simulated total was **$36,213,229.30** over 1,445 days.
+The latest shared window runs from January 1, 2023 through December 26, 2026. The simulated total was **$36,229,030.95** over 1,456 days.
 
 | Measure | Calculation | Result |
 |:---|:---|---:|
-| Annualized trading P&L | Total P&L × 365 ÷ 1,445 | $9,147,286.29 |
-| Annualized trading ROC | Annualized trading P&L ÷ $9,436,855.92 | 96.93% |
-| Maximum drawdown | Largest decline from a prior peak ÷ $9,436,855.92 | −4.54% |
+| Annualized trading P&L | Total P&L × 365 ÷ 1,456 | $9,082,140.31 |
+| Annualized trading ROC | Annualized trading P&L ÷ $9,455,340.41 | 96.05% |
+| Maximum drawdown | Largest decline from a prior peak ÷ $9,455,340.41 | −4.53% |
 
-| Account | Modeled capital through December 15, 2026 |
+| Account | Modeled capital through December 26, 2026 |
 |:---|---:|
-| ERCOT PTP Long + Short | $2,698,924.49 |
+| ERCOT PTP Long + Short | $2,717,408.98 |
 | SPP Long + Short | $4,106,467.02 |
 | PJM Virtual Balanced + UTC Balanced | $2,631,464.41 |
-| **Total** | **$9,436,855.92** |
+| **Total** | **$9,455,340.41** |
 
 The largest decline from a previous peak, including an opening peak of zero, was $428,252.68. Each account has separate funding and uses its own peak operating cash, subject to a $1 million planning floor, plus twice its maximum trading drawdown. Funding uses only the common window. The full-period requirement would only be known afterward.
 
 PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Balanced and UTC Balanced. We check the two filing categories separately. A host would need to confirm its own limits. The December 11, 2024 replay removes a terminated pricing node and restores prices for the other affected orders.
 
-## December observations
+## Recent observations
 
-December 1–15 adds 15 simulated days. The joint PJM account earned $53,773.08 after estimated charges. The December replay restores the seven prior daily price ranges used for each UTC hour and corrects three node identifiers. Both PJM strategies were cleared together again. Monthly administration uses the November schedule. SPP Long + Short lost $129,168.62 after charges from the December 25 reports. SPP Short alone lost $123,132.52 and is excluded from the combined calculation. The SPP model clears separate strategy curves together. Opposing bids can require separate filing arrangements.
+From December 1, 2026 through December 26, 2026, the simulated result was **−$203,106.29**. ERCOT PTP contributed −$145,191.63, SPP −$115,733.92 and PJM $57,819.26.
 
-ERCOT PTP Long + Short lost $156,351 over December 1–25. December 16–25 is outside the combined period. The simulation uses reconstructed orders, with incomplete evidence of the original publication times.
+The latest figures include reconstructed orders and estimated market charges. Product methodologies give the dates and assumptions. The December 2026 PJM replay uses the November administration schedule where final rates are unavailable. Opposing SPP orders may require separate filing arrangements.
 
 ## Hosted trials
 
@@ -41,7 +41,7 @@ The $1 million operating floor is a planning convention. A smaller trial require
 
 | Market | Account | Modeled capital |
 |:---|:---|---:|
-| ERCOT | PTP Long + Short | $2,698,924.49 |
+| ERCOT | PTP Long + Short | $2,717,408.98 |
 | SPP | Long + Short | $4,106,467.02 |
 | PJM | Virtual Balanced + UTC Balanced | $2,631,464.41 |
 | MISO | Short | $1,638,921.86 |
@@ -49,11 +49,11 @@ The $1 million operating floor is a planning convention. A smaller trial require
 | ISO-NE | Short | $1,639,242.68 |
 | NYISO | Short | $1,137,438.29 |
 
-We use separate funding for each market. These funding figures apply to the comparison ending November 30, 2026. Operating cash covers peak posted credit, unsettled obligations and declines in settled cash, with a $1 million planning floor per account. The reserve adds twice each account’s maximum trading drawdown. Cash and reserve estimates depend on history and could not have been known in advance.
+We use separate funding for each market. These funding figures apply to the comparison ending December 26, 2026. Operating cash covers peak posted credit, unsettled obligations and declines in settled cash, with a $1 million planning floor per account. The reserve adds twice each account’s maximum trading drawdown. Cash and reserve estimates depend on history and could not have been known in advance.
 
 ## Seven-market comparison
 
-The seven-market comparison starts on March 3, 2023, when all seven histories overlap. It ends on November 30, 2026. This separate window includes 1,369 days. The chart summarizes seven individual accounts, every three-market combination and the single seven-market group. Maximum drawdown ranged from 2.9% to 11.8% across the 35 trios. Comparisons use daily Pearson correlations in USD, with one account per market. A broader set of accounts requires more total funding. Low correlations can change during market stress.
+The seven-market comparison starts on March 3, 2023, when all seven histories overlap. It ends on December 26, 2026. This separate window includes 1,395 days. The chart summarizes seven individual accounts, every three-market combination and the single seven-market group. Maximum drawdown ranged from 3.7% to 11.8% across the 35 trios. Comparisons use daily Pearson correlations in USD, with one account per market. A broader set of accounts requires more total funding. Low correlations can change during market stress.
 
 ## Data guide
 
