@@ -18,7 +18,7 @@ Results include modeled price impact and trading charges. We selected the strate
 
 These individual results fall outside the three-market comparison.
 
-- **ERCOT PTP Long + Short** lost **$149,312** in the December 1–18 simulation.
+- **ERCOT PTP Long + Short** lost **$156,351** in the December 1–25 simulation.
 - **SPP Short alone** has an estimated **$139,000 loss** for December 1–15. This preliminary reconstruction still needs order and settlement checks. [Scope of the estimate](methodology.md#december-observations)
 
 ## Comparing seven markets

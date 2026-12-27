@@ -44,7 +44,7 @@ In a separate PJM stress test, we reduced market depth to 60% of the reference l
 
 ## December observations
 
-The three-market and seven-market calculations stop on November 30, 2026, the latest common date. ERCOT PTP Long + Short lost $149,312 in its December 1–18 simulation. The ERCOT reference funding estimate is unchanged when the calculation ends on November 30.
+The three-market and seven-market calculations stop on November 30, 2026, the latest common date. ERCOT PTP Long + Short lost $156,351 in its December 1–25 simulation. The ERCOT reference funding estimate is unchanged when the calculation ends on November 30.
 
 A preliminary internal reconstruction suggests an SPP Short loss of about $139,000 on December 1–15. The underlying orders and settlements have yet to be reconciled with the historical version. This figure is excluded from all return, risk and correlation calculations. The SPP account in both comparisons uses Long + Short. Its joint December result cannot be inferred from Short alone, and no portfolio result is shown for December.
 
