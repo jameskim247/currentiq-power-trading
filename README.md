@@ -2,24 +2,23 @@
 
 # Day-ahead power trading across ERCOT, SPP and PJM
 
-**Simulated results · January 1, 2023 – November 30, 2026 · 1,430 shared days**
+**Simulated results · January 1, 2023 – December 15, 2026 · 1,445 shared days**
 
 | Annualized trading P&L | Annualized return on capital | Maximum drawdown |
 |---:|---:|---:|
-| **$9.30M** | **98.5%** | **−3.54%** |
+| **$9.15M** | **96.9%** | **−4.54%** |
 
-ERCOT PTP and SPP each use Long + Short. PJM combines Virtual Balanced and UTC Balanced in one auction. Each market has its own funding. All three lost money on **54 days**.
+ERCOT PTP and SPP each use Long + Short. PJM combines Virtual Balanced and UTC Balanced in one auction. Each market has its own funding. All three lost money on **56 days**.
 
 Results include modeled price impact and trading charges. We selected the strategies and combination after reviewing 2023–2026. Live execution and PJM filing capacity remain unverified.
 
 [Daily three-market results](data/trio-daily.csv) · [How we measured returns and risk](methodology.md) · [Discuss hosting](mailto:info@currentiq.app)
 
-### December 2026 updates
+### December 2026
 
-These individual results fall outside the three-market comparison.
+The three-market simulation returned **−$218,857.50** for December 1–15. That includes −$129,168.62 for SPP Long + Short.
 
-- **ERCOT PTP Long + Short** lost **$156,351** in the December 1–25 simulation.
-- **SPP Long + Short** lost **$129,169** in the December 1–15 simulation. Short alone lost $123,133. [Details](methodology.md#december-observations)
+ERCOT PTP Long + Short lost **$156,351** from December 1–25. Only the first 15 days enter the combined result. [Calculation details](methodology.md#december-observations)
 
 ## Comparing seven markets
 
