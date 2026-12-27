@@ -19,7 +19,7 @@ Results include modeled price impact and trading charges. We selected the strate
 These individual results fall outside the three-market comparison.
 
 - **ERCOT PTP Long + Short** lost **$156,351** in the December 1–25 simulation.
-- **SPP Short alone** has an estimated **$139,000 loss** for December 1–15. This preliminary reconstruction still needs order and settlement checks. [Scope of the estimate](methodology.md#december-observations)
+- **SPP Long + Short** lost **$129,169** in the December 1–15 simulation. Short alone lost $123,133. [Details](methodology.md#december-observations)
 
 ## Comparing seven markets
 
@@ -51,7 +51,7 @@ Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost 
 |:---|:---|:---|
 | [ERCOT PTP](https://github.com/jameskim247/ptp-track-record/blob/main/README.md) | 2026-12-25 | [Brief](https://github.com/jameskim247/ptp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ptp-track-record/blob/main/methodology.md) |
 | [ERCOT Virtual](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/README.md) | 2026-12-25 | [Brief](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/methodology.md) |
-| [SPP](https://github.com/jameskim247/spp-track-record/blob/main/README.md) | 2026-11-30 | [Brief](https://github.com/jameskim247/spp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/spp-track-record/blob/main/methodology.md) |
+| [SPP](https://github.com/jameskim247/spp-track-record/blob/main/README.md) | 2026-12-15 | [Brief](https://github.com/jameskim247/spp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/spp-track-record/blob/main/methodology.md) |
 | [PJM Virtual](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/README.md) | 2026-11-30 | [Brief](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/methodology.md) |
 | [PJM UTC](https://github.com/jameskim247/pjm-utc-track-record/blob/main/README.md) | 2026-11-30 | [Brief](https://github.com/jameskim247/pjm-utc-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-utc-track-record/blob/main/methodology.md) |
 | [CAISO](https://github.com/jameskim247/caiso-paper-track-record/blob/main/README.md) | 2026-12-25 | [Brief](https://github.com/jameskim247/caiso-paper-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/caiso-paper-track-record/blob/main/methodology.md) |
