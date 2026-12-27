@@ -37,6 +37,26 @@ The latest figures include reconstructed orders and estimated market charges. Pr
 
 The $1 million operating floor is a planning convention. A smaller trial requires its own clearing and funding analysis. Under the ERCOT PTP Long + Short sizing rule tested at $250,000, no order reached the minimum size. This finding applies only to that rule and portfolio.
 
+## Product correlations
+
+**March 3, 2023 – December 26, 2026 · 1,395 shared days**
+
+We compare one [strategy or portfolio per product](README.md#all-nine-products) using Pearson correlation of simulated daily trading P&L in USD. We match delivery dates from the latest start to the earliest end across all nine records. Each day has equal weight. We include recorded zero results and require complete daily records. The count below 0.20 uses the absolute values of unrounded correlations across the 36 unique pairs.
+
+| Product | ERCOT PTP | ERCOT Virtual | SPP | PJM Virtual | PJM UTC | MISO | CAISO | ISO-NE | NYISO |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ERCOT PTP | — | +0.51 | +0.07 | +0.02 | −0.01 | +0.05 | +0.01 | 0.00 | 0.00 |
+| ERCOT Virtual | +0.51 | — | +0.14 | 0.00 | +0.04 | +0.10 | +0.01 | +0.05 | +0.02 |
+| SPP | +0.07 | +0.14 | — | −0.02 | +0.01 | +0.16 | +0.04 | 0.00 | −0.06 |
+| PJM Virtual | +0.02 | 0.00 | −0.02 | — | +0.36 | −0.04 | −0.03 | +0.01 | +0.11 |
+| PJM UTC | −0.01 | +0.04 | +0.01 | +0.36 | — | +0.04 | +0.01 | +0.07 | +0.11 |
+| MISO | +0.05 | +0.10 | +0.16 | −0.04 | +0.04 | — | +0.02 | +0.06 | −0.04 |
+| CAISO | +0.01 | +0.01 | +0.04 | −0.03 | +0.01 | +0.02 | — | +0.02 | −0.04 |
+| ISO-NE | 0.00 | +0.05 | 0.00 | +0.01 | +0.07 | +0.06 | +0.02 | — | +0.04 |
+| NYISO | 0.00 | +0.02 | −0.06 | +0.11 | +0.11 | −0.04 | −0.04 | +0.04 | — |
+
+The diagonal marks each product against itself. A positive value means the two results tended to move together. Low correlation can still coincide with losses on the same day. The product series use separate auctions for comparison and should not be added to estimate a combined account.
+
 ## Seven-market reference funding
 
 | Market | Account | Modeled capital |
@@ -55,14 +75,30 @@ We use separate funding for each market. These funding figures apply to the comp
 
 The seven-market comparison starts on March 3, 2023, when all seven histories overlap. It ends on December 26, 2026. This separate window includes 1,395 days. The chart summarizes seven individual accounts, every three-market combination and the single seven-market group. Maximum drawdown ranged from 3.7% to 11.8% across the 35 trios. Comparisons use daily Pearson correlations in USD, with one account per market. A broader set of accounts requires more total funding. Low correlations can change during market stress.
 
+### Daily correlation by market
+
+Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **284 days**.
+
+| Market | ERCOT | SPP | PJM | MISO | CAISO | ISO-NE | NYISO |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| ERCOT | — | +0.07 | +0.01 | +0.05 | +0.01 | 0.00 | 0.00 |
+| SPP | +0.07 | — | -0.01 | +0.16 | +0.04 | 0.00 | -0.06 |
+| PJM | +0.01 | -0.01 | — | -0.01 | -0.02 | +0.04 | +0.13 |
+| MISO | +0.05 | +0.16 | -0.01 | — | +0.02 | +0.06 | -0.04 |
+| CAISO | +0.01 | +0.04 | -0.02 | +0.02 | — | +0.02 | -0.04 |
+| ISO-NE | 0.00 | 0.00 | +0.04 | +0.06 | +0.02 | — | +0.04 |
+| NYISO | 0.00 | -0.06 | +0.13 | -0.04 | -0.04 | +0.04 | — |
+
 ## Data guide
 
 | File | Contents |
 |:---|:---|
 | [Three markets](data/trio-daily.csv) | Delivery date, trading P&L for each account, total daily P&L, cumulative P&L and drawdown from the running peak in USD. Drawdowns are negative. |
 | [PJM combined account](data/pjm-joint.csv) | Delivery date and joint trading P&L in USD for the three-market window. |
+| [Nine products](data/product-daily.csv) | Delivery date and standalone simulated P&L in USD for each selected product. |
+| [Product correlations](data/product-correlation.csv) | Nine-by-nine Pearson matrix over the dates in the nine-product file. |
 | [Seven markets](data/daily.csv) | Delivery date and trading P&L in USD for each market on common dates. |
-| [Daily correlations](data/correlation.csv) | Pairwise Pearson correlation coefficients for the seven accounts. |
+| [Market correlations](data/correlation.csv) | Pairwise Pearson correlation coefficients for the seven accounts. |
 | [Drawdowns](data/drawdown.csv) | Markets, count and maximum drawdown as a positive percentage of combined capital. |
 
 The three-market file uses the published precision of each input series. On December 11, 2024 the PJM value differs from its higher-precision seven-market value by less than half a cent.

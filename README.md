@@ -18,7 +18,35 @@ Results include modeled price impact and estimated charges. We selected the stra
 
 From December 1, 2026 through December 26, 2026, the simulated result was **−$203,106.29**. ERCOT PTP contributed −$145,191.63, SPP −$115,733.92 and PJM $57,819.26.
 
-## Comparing seven markets
+## All nine products
+
+Each row links to the daily record used in the correlation chart.
+
+| Market and product | Results through | Strategy or portfolio | Resources |
+|:---|:---|:---|:---|
+| [ERCOT PTP](https://github.com/jameskim247/ptp-track-record/blob/main/README.md) | 2026-12-26 | [Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv) | [Brief](https://github.com/jameskim247/ptp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ptp-track-record/blob/main/methodology.md) |
+| [ERCOT Virtual](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/README.md) | 2026-12-26 | [Balanced](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/methodology.md) |
+| [SPP](https://github.com/jameskim247/spp-track-record/blob/main/README.md) | 2026-12-26 | [Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) | [Brief](https://github.com/jameskim247/spp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/spp-track-record/blob/main/methodology.md) |
+| [PJM Virtual](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/README.md) | 2026-12-26 | [Balanced](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/methodology.md) |
+| [PJM UTC](https://github.com/jameskim247/pjm-utc-track-record/blob/main/README.md) | 2026-12-26 | [Balanced](https://github.com/jameskim247/pjm-utc-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/pjm-utc-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-utc-track-record/blob/main/methodology.md) |
+| [MISO](https://github.com/jameskim247/miso-track-record/blob/main/README.md) | 2026-12-26 | [Short](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/miso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/miso-track-record/blob/main/methodology.md) |
+| [CAISO](https://github.com/jameskim247/caiso-paper-track-record/blob/main/README.md) | 2026-12-26 | [Short](https://github.com/jameskim247/caiso-paper-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/caiso-paper-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/caiso-paper-track-record/blob/main/methodology.md) |
+| [ISO-NE](https://github.com/jameskim247/isone-track-record/blob/main/README.md) | 2026-12-26 | [Short](https://github.com/jameskim247/isone-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/isone-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/isone-track-record/blob/main/methodology.md) |
+| [NYISO](https://github.com/jameskim247/nyiso-track-record/blob/main/README.md) | 2026-12-26 | [Short](https://github.com/jameskim247/nyiso-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/nyiso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/nyiso-track-record/blob/main/methodology.md) |
+
+## Daily correlation by product
+
+**March 3, 2023 – December 26, 2026 · 1,395 shared days**
+
+**34 of 36 pairs** had a daily P&L correlation below 0.20 in absolute value. Within ERCOT, PTP and Virtual had a correlation of **+0.51**. Within PJM, Virtual and UTC were at **+0.36**.
+
+![Daily P&L correlation across nine simulated products. The linked table gives every value.](assets/product-correlation.png)
+
+On **292 days**, five or more products lost money. Trading the products together can change fills, prices and funding needs.
+
+[View the table](methodology.md#product-correlations) · [Download correlations](data/product-correlation.csv) · [Download daily P&L](data/product-daily.csv)
+
+## Drawdown across seven markets
 
 **March 3, 2023 – December 26, 2026 · 1,395 shared days**
 
@@ -26,35 +54,9 @@ The median maximum drawdown was **8.8%** across individual accounts and **4.8%**
 
 ![Maximum drawdown as a share of separately funded accounts](assets/drawdown.png)
 
-### Daily P&L correlation
+This comparison uses ERCOT PTP alone for ERCOT and the two PJM strategies cleared together in one account.
 
-Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **284 days**.
-
-| Market | ERCOT | SPP | PJM | MISO | CAISO | ISO-NE | NYISO |
-|:---|---:|---:|---:|---:|---:|---:|---:|
-| ERCOT | — | +0.07 | +0.01 | +0.05 | +0.01 | 0.00 | 0.00 |
-| SPP | +0.07 | — | -0.01 | +0.16 | +0.04 | 0.00 | -0.06 |
-| PJM | +0.01 | -0.01 | — | -0.01 | -0.02 | +0.04 | +0.13 |
-| MISO | +0.05 | +0.16 | -0.01 | — | +0.02 | +0.06 | -0.04 |
-| CAISO | +0.01 | +0.04 | -0.02 | +0.02 | — | +0.02 | -0.04 |
-| ISO-NE | 0.00 | 0.00 | +0.04 | +0.06 | +0.02 | — | +0.04 |
-| NYISO | 0.00 | -0.06 | +0.13 | -0.04 | -0.04 | +0.04 | — |
-
-[Daily seven-market results](data/daily.csv) · [Daily correlations](data/correlation.csv) · [All drawdowns](data/drawdown.csv)
-
-## All nine products
-
-| Market and product | Results through | Resources |
-|:---|:---|:---|
-| [ERCOT PTP](https://github.com/jameskim247/ptp-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/ptp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ptp-track-record/blob/main/methodology.md) |
-| [ERCOT Virtual](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/methodology.md) |
-| [SPP](https://github.com/jameskim247/spp-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/spp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/spp-track-record/blob/main/methodology.md) |
-| [PJM Virtual](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/methodology.md) |
-| [PJM UTC](https://github.com/jameskim247/pjm-utc-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/pjm-utc-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-utc-track-record/blob/main/methodology.md) |
-| [CAISO](https://github.com/jameskim247/caiso-paper-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/caiso-paper-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/caiso-paper-track-record/blob/main/methodology.md) |
-| [MISO](https://github.com/jameskim247/miso-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/miso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/miso-track-record/blob/main/methodology.md) |
-| [ISO-NE](https://github.com/jameskim247/isone-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/isone-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/isone-track-record/blob/main/methodology.md) |
-| [NYISO](https://github.com/jameskim247/nyiso-track-record/blob/main/README.md) | 2026-12-26 | [Brief](https://github.com/jameskim247/nyiso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/nyiso-track-record/blob/main/methodology.md) |
+[Daily seven-market results](data/daily.csv) · [Market correlations](data/correlation.csv) · [All drawdowns](data/drawdown.csv)
 
 ## Hosting a strategy or portfolio
 
