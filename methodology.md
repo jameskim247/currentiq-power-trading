@@ -38,15 +38,15 @@ To reproduce an ID, take the lowercase hexadecimal SHA-256 of the UTF-8 JSON arr
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
-The latest shared window runs from January 1, 2023 through December 26, 2026. The simulated total was **$36,229,030.95** over 1,456 days.
+The latest shared window runs from January 1, 2023 through December 27, 2026. The simulated total was **$36,239,907.98** over 1,457 days.
 
 | Measure | Calculation | Result |
 |:---|:---|---:|
-| Annualized trading P&L | Total P&L × 365 ÷ 1,456 | $9,082,140.31 |
-| Annualized trading ROC | Annualized trading P&L ÷ $9,455,340.41 | 96.05% |
+| Annualized trading P&L | Total P&L × 365 ÷ 1,457 | $9,078,631.72 |
+| Annualized trading ROC | Annualized trading P&L ÷ $9,455,340.41 | 96.02% |
 | Maximum drawdown | Largest decline from a prior peak ÷ $9,455,340.41 | −4.53% |
 
-| Account | Modeled capital through December 26, 2026 |
+| Account | Modeled capital through December 27, 2026 |
 |:---|---:|
 | ERCOT PTP Long + Short | $2,717,408.98 |
 | SPP Long + Short | $4,106,467.02 |
@@ -59,7 +59,7 @@ PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Ba
 
 ### Latest month for the PJM comparison
 
-From December 1, 2026 through December 26, 2026, the simulated result was **−$203,106.29**. ERCOT PTP contributed −$145,191.63, SPP −$115,733.92 and PJM $57,819.26.
+From December 1, 2026 through December 27, 2026, the simulated result was **−$192,229.27**. ERCOT PTP contributed −$140,550.72, SPP −$109,006.07 and PJM $57,327.53.
 
 The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable. Opposing SPP orders may require separate filing arrangements.
 

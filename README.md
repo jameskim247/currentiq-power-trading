@@ -18,9 +18,9 @@ Results include modeled price impact and market charges. The strategies were sel
 
 **Latest month** · December 1, 2026 through December 27, 2026 · **−$201,866.27**
 
-**[Platform comparison](data/trio-daily.csv)** · ERCOT PTP and SPP with PJM Virtual and UTC in place of MISO · January 1, 2023 – December 26, 2026
+**[Platform comparison](data/trio-daily.csv)** · ERCOT PTP and SPP with PJM Virtual and UTC in place of MISO · January 1, 2023 – December 27, 2026
 
-$9.08M annualized P&L · 96.1% annualized trading ROC · −4.53% maximum drawdown. The portfolios overlap and should be evaluated separately.
+$9.08M annualized P&L · 96.0% annualized trading ROC · −4.53% maximum drawdown. The portfolios overlap and should be evaluated separately.
 
 ## All nine products
 
