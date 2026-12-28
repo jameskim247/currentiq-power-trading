@@ -1,10 +1,40 @@
 # How we measured trading returns and risk
 
-[Overview](README.md) · [Three-market daily results](data/trio-daily.csv) · [Seven-market daily results](data/daily.csv)
+[Overview](README.md) · [Featured portfolio](data/featured-daily.csv) · [PJM comparison](data/trio-daily.csv) · [Seven-market daily results](data/daily.csv)
 
 **All results are simulations.** We developed the strategies and chose the combination with knowledge of 2023–2026. The analysis includes modeled own-price impact and trading charges. It excludes cash interest, overhead and partner compensation. Neither live fills nor future returns are established.
 
-## The three-market portfolio
+## Featured portfolio
+
+We add the three separately funded accounts on every shared delivery day. The common window covers March 3, 2023 through December 26, 2026. We exclude ERCOT Virtual to avoid counting overlapping trades or assuming shared credit.
+
+| Account | Modeled funding |
+|:---|---:|
+| [ERCOT PTP Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv) | $2,717,408.98 |
+| [SPP Virtual Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) | $4,106,467.02 |
+| [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) | $2,396,157.79 |
+| **Total** | **$9,220,033.79** |
+
+Trading P&L of **$30,541,062.94** over 1,395 days gives **$7,991,030.81** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.67%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$483,468.27** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
+
+## Daily record checks
+
+Each product’s daily ID links to its private order record. A portfolio within one product has its own ID. The ID identifies the orders and does not establish execution or the time of submission.
+
+Each file below adds a combined ID using the component IDs in the order shown. B, L and S mean Balanced, Long and Short. LS is the joint Long + Short strategy.
+
+| File | Product / selection, in order |
+|:---|:---|
+| data/featured-daily.csv | ercot_ptp / LS, spp / LS, miso / B |
+| data/daily.csv | ercot_ptp / LS, spp / LS, pjm_virtual / B, pjm_utc / B, miso / S, caiso / S, isone / S, nyiso / S |
+| data/pjm-joint.csv | pjm_virtual / B, pjm_utc / B |
+| data/trio-daily.csv | ercot_ptp / LS, spp / LS, pjm_virtual / B, pjm_utc / B |
+| data/product-daily.csv | ercot_ptp / LS, ercot_virtual / B, spp / LS, pjm_virtual / B, pjm_utc / B, miso / S, caiso / S, isone / S, nyiso / S |
+
+To reproduce an ID, take the lowercase hexadecimal SHA-256 of the UTF-8 JSON array ["currentiq-rollup-v1",file,date,components]. Use the relative file path above, an ISO date and an ordered array of [product,selection,decision_id] arrays. Encode all values as strings, without spaces between JSON tokens or a trailing newline. The IDs stay stable when only settlement prices change. Use Git history to compare result versions.
+
+## Additional comparison with PJM
+
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
@@ -27,11 +57,11 @@ The largest decline from a previous peak, including an opening peak of zero, was
 
 PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Balanced and UTC Balanced. We check the two filing categories separately. A host would need to confirm its own limits. The December 11, 2024 replay removes a terminated pricing node and restores prices for the other affected orders.
 
-## Recent observations
+### Latest month for the PJM comparison
 
 From December 1, 2026 through December 26, 2026, the simulated result was **−$203,106.29**. ERCOT PTP contributed −$145,191.63, SPP −$115,733.92 and PJM $57,819.26.
 
-The latest figures include reconstructed orders and estimated market charges. Product methodologies give the dates and assumptions. The December 2026 PJM replay uses the November administration schedule where final rates are unavailable. Opposing SPP orders may require separate filing arrangements.
+The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable. Opposing SPP orders may require separate filing arrangements.
 
 ## Hosted trials
 
@@ -93,7 +123,8 @@ Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost 
 
 | File | Contents |
 |:---|:---|
-| [Three markets](data/trio-daily.csv) | Delivery date, trading P&L for each account, total daily P&L, cumulative P&L and drawdown from the running peak in USD. Drawdowns are negative. |
+| [Featured portfolio](data/featured-daily.csv) | Daily P&L by account, total P&L, cumulative P&L, drawdown in USD and the combined ID. |
+| [PJM comparison](data/trio-daily.csv) | Delivery date, trading P&L for each account, total daily P&L, cumulative P&L and drawdown from the running peak in USD. Drawdowns are negative. |
 | [PJM combined account](data/pjm-joint.csv) | Delivery date and joint trading P&L in USD for the three-market window. |
 | [Nine products](data/product-daily.csv) | Delivery date and standalone simulated P&L in USD for each selected product. |
 | [Product correlations](data/product-correlation.csv) | Nine-by-nine Pearson matrix over the dates in the nine-product file. |
@@ -101,4 +132,4 @@ Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost 
 | [Market correlations](data/correlation.csv) | Pairwise Pearson correlation coefficients for the seven accounts. |
 | [Drawdowns](data/drawdown.csv) | Markets, count and maximum drawdown as a positive percentage of combined capital. |
 
-The three-market file uses the published precision of each input series. On December 11, 2024 the PJM value differs from its higher-precision seven-market value by less than half a cent.
+The PJM comparison file uses the published precision of each input series. On December 11, 2024 the PJM value differs from its higher-precision seven-market value by less than half a cent.

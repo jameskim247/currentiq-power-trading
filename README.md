@@ -1,26 +1,30 @@
 <a href="https://currentiq.app/"><img src="assets/currentiq.png" width="150" alt="CurrentIQ"></a>
 
-# Day-ahead power trading across ERCOT, SPP and PJM
+# Day-ahead power trading across ERCOT, SPP and MISO
 
-**Simulated results · January 1, 2023 – December 26, 2026 · 1,456 shared days**
+**Modeled performance · March 3, 2023 – December 26, 2026 · 1,395 common days**
 
-| Annualized trading P&L | Annualized return on capital | Maximum drawdown |
+| Annualized trading P&L | Annualized trading ROC | Maximum drawdown |
 |---:|---:|---:|
-| **$9.08M** | **96.1%** | **−4.53%** |
+| **$7.99M** | **86.7%** | **−5.24%** |
 
-ERCOT PTP and SPP each use Long + Short. PJM combines Virtual Balanced and UTC Balanced in one auction. Each market has its own funding. All three lost money on **57 days**.
+The portfolio combines [ERCOT PTP Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv), [SPP Virtual Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) and [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) in three separately funded accounts.
 
-Results include modeled price impact and estimated charges. We selected the strategies and combination after reviewing 2023–2026. Live execution and PJM filing capacity remain unverified.
+**[ERCOT Virtual Long + Short](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/data/portfolios/long-short/daily.csv)** is also available for evaluation. It is excluded from this total because combining both ERCOT products would require a shared auction and credit calculation.
 
-[Daily three-market results](data/trio-daily.csv) · [How we measured returns and risk](methodology.md) · [Discuss hosting](mailto:info@currentiq.app)
+[Daily portfolio results](data/featured-daily.csv) · [Methodology and verification](methodology.md) · [Discuss hosting](mailto:info@currentiq.app)
 
-### December 2026
+Results include modeled price impact and market charges. The strategies were selected using this history. Actual fills, costs and losses can differ.
 
-From December 1, 2026 through December 26, 2026, the simulated result was **−$203,106.29**. ERCOT PTP contributed −$145,191.63, SPP −$115,733.92 and PJM $57,819.26.
+**Latest month** · December 1, 2026 through December 26, 2026 · **−$216,303.99**
+
+**[Platform comparison](data/trio-daily.csv)** · ERCOT PTP and SPP with PJM Virtual and UTC in place of MISO · January 1, 2023 – December 26, 2026
+
+$9.08M annualized P&L · 96.1% annualized trading ROC · −4.53% maximum drawdown. The portfolios overlap and should be evaluated separately.
 
 ## All nine products
 
-Each row links to the daily record used in the correlation chart.
+Each link opens the selection used in the correlation chart. This comparison uses MISO Short and ERCOT Virtual Balanced. The featured selections above are linked separately.
 
 | Market and product | Results through | Strategy or portfolio | Resources |
 |:---|:---|:---|:---|
