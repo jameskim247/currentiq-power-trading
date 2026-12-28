@@ -2,11 +2,11 @@
 
 # Day-ahead power trading across ERCOT, SPP and MISO
 
-**Modeled performance · March 3, 2023 – December 26, 2026 · 1,395 common days**
+**Modeled performance · March 3, 2023 – December 27, 2026 · 1,396 common days**
 
 | Annualized trading P&L | Annualized trading ROC | Maximum drawdown |
 |---:|---:|---:|
-| **$7.99M** | **86.7%** | **−5.24%** |
+| **$7.99M** | **86.6%** | **−5.24%** |
 
 The portfolio combines [ERCOT PTP Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv), [SPP Virtual Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) and [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) in three separately funded accounts.
 
@@ -16,7 +16,7 @@ The portfolio combines [ERCOT PTP Long + Short](https://github.com/jameskim247/p
 
 Results include modeled price impact and market charges. The strategies were selected using this history. Actual fills, costs and losses can differ.
 
-**Latest month** · December 1, 2026 through December 26, 2026 · **−$216,303.99**
+**Latest month** · December 1, 2026 through December 27, 2026 · **−$201,866.27**
 
 **[Platform comparison](data/trio-daily.csv)** · ERCOT PTP and SPP with PJM Virtual and UTC in place of MISO · January 1, 2023 – December 26, 2026
 
@@ -28,11 +28,11 @@ Each link opens the selection used in the correlation chart. This comparison use
 
 | Market and product | Results through | Strategy or portfolio | Resources |
 |:---|:---|:---|:---|
-| [ERCOT PTP](https://github.com/jameskim247/ptp-track-record/blob/main/README.md) | 2026-12-26 | [Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv) | [Brief](https://github.com/jameskim247/ptp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ptp-track-record/blob/main/methodology.md) |
-| [ERCOT Virtual](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/README.md) | 2026-12-26 | [Balanced](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/methodology.md) |
+| [ERCOT PTP](https://github.com/jameskim247/ptp-track-record/blob/main/README.md) | 2026-12-27 | [Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv) | [Brief](https://github.com/jameskim247/ptp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ptp-track-record/blob/main/methodology.md) |
+| [ERCOT Virtual](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/README.md) | 2026-12-27 | [Balanced](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/ercot-virtual-track-record/blob/main/methodology.md) |
 | [SPP](https://github.com/jameskim247/spp-track-record/blob/main/README.md) | 2026-12-27 | [Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) | [Brief](https://github.com/jameskim247/spp-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/spp-track-record/blob/main/methodology.md) |
 | [PJM Virtual](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/README.md) | 2026-12-26 | [Balanced](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/methodology.md) |
-| [PJM UTC](https://github.com/jameskim247/pjm-utc-track-record/blob/main/README.md) | 2026-12-26 | [Balanced](https://github.com/jameskim247/pjm-utc-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/pjm-utc-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-utc-track-record/blob/main/methodology.md) |
+| [PJM UTC](https://github.com/jameskim247/pjm-utc-track-record/blob/main/README.md) | 2026-12-27 | [Balanced](https://github.com/jameskim247/pjm-utc-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/pjm-utc-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-utc-track-record/blob/main/methodology.md) |
 | [MISO](https://github.com/jameskim247/miso-track-record/blob/main/README.md) | 2026-12-27 | [Short](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/miso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/miso-track-record/blob/main/methodology.md) |
 | [CAISO](https://github.com/jameskim247/caiso-paper-track-record/blob/main/README.md) | 2026-12-26 | [Short](https://github.com/jameskim247/caiso-paper-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/caiso-paper-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/caiso-paper-track-record/blob/main/methodology.md) |
 | [ISO-NE](https://github.com/jameskim247/isone-track-record/blob/main/README.md) | 2026-12-27 | [Short](https://github.com/jameskim247/isone-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/isone-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/isone-track-record/blob/main/methodology.md) |
