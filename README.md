@@ -16,7 +16,7 @@ The portfolio combines [ERCOT PTP Long + Short](https://github.com/jameskim247/p
 
 Results include modeled price impact and market charges. The strategies were selected using this history. Actual fills, costs and losses can differ.
 
-**Latest month** · December 1, 2026 through December 27, 2026 · **−$201,866.27**
+**Latest month** · December 1, 2026 through December 27, 2026 · **−$201,875.46**
 
 **[Platform comparison](data/trio-daily.csv)** · ERCOT PTP and SPP with PJM Virtual and UTC in place of MISO · January 1, 2023 – December 27, 2026
 
