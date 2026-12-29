@@ -61,7 +61,7 @@ PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Ba
 
 From December 1, 2026 through December 27, 2026, the simulated result was **−$192,194.81**. ERCOT PTP contributed −$140,550.72, SPP −$108,970.33 and PJM $57,326.24.
 
-The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable. The SPP and MISO records apply price limits and net opposing orders by account, location and hour. [Prior comparison](https://github.com/jameskim247/currentiq-power-trading/tree/a93c130ca24cfff88686435063555cddfb8155d8/data).
+The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable.
 
 ## Hosted trials
 
