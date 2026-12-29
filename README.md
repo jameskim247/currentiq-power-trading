@@ -44,7 +44,7 @@ Each link opens the selection used in the correlation chart. This comparison use
 
 ![Daily P&L correlation across nine simulated products. The linked table gives every value.](assets/product-correlation.png)
 
-On **292 days**, five or more products lost money. Trading the products together can change fills, prices and funding needs.
+On **291 days**, five or more products lost money. Trading the products together can change fills, prices and funding needs.
 
 [View the table](methodology.md#product-correlations) · [Download correlations](data/product-correlation.csv) · [Download daily P&L](data/product-daily.csv)
 

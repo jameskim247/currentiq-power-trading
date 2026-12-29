@@ -38,12 +38,12 @@ To reproduce an ID, take the lowercase hexadecimal SHA-256 of the UTF-8 JSON arr
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
-The latest shared window runs from January 1, 2023 through December 27, 2026. The simulated total was **$36,250,719.89** over 1,457 days.
+The latest shared window runs from January 1, 2023 through December 27, 2026. The simulated total was **$36,264,762.83** over 1,457 days.
 
 | Measure | Calculation | Result |
 |:---|:---|---:|
-| Annualized trading P&L | Total P&L × 365 ÷ 1,457 | $9,081,340.26 |
-| Annualized trading ROC | Annualized trading P&L ÷ $9,450,381.81 | 96.09% |
+| Annualized trading P&L | Total P&L × 365 ÷ 1,457 | $9,084,858.23 |
+| Annualized trading ROC | Annualized trading P&L ÷ $9,450,381.81 | 96.13% |
 | Maximum drawdown | Largest decline from a prior peak ÷ $9,450,381.81 | −4.53% |
 
 | Account | Modeled capital through December 27, 2026 |
@@ -59,7 +59,7 @@ PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Ba
 
 ### Latest month for the PJM comparison
 
-From December 1, 2026 through December 27, 2026, the simulated result was **−$192,194.81**. ERCOT PTP contributed −$140,550.72, SPP −$108,970.33 and PJM $57,326.24.
+From December 1, 2026 through December 27, 2026, the simulated result was **−$178,151.87**. ERCOT PTP contributed −$140,550.72, SPP −$108,970.33 and PJM $71,369.18.
 
 The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable.
 
@@ -107,7 +107,7 @@ The seven-market comparison starts on March 3, 2023, when all seven histories ov
 
 ### Daily correlation by market
 
-Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **284 days**.
+Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **283 days**.
 
 | Market | ERCOT | SPP | PJM | MISO | CAISO | ISO-NE | NYISO |
 |:---|---:|---:|---:|---:|---:|---:|---:|
