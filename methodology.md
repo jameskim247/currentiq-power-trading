@@ -69,7 +69,7 @@ The $1 million operating floor is a planning convention. A smaller trial require
 
 ## Product correlations
 
-**March 3, 2023 – December 27, 2026 · 1,396 shared days**
+**March 3, 2023 – December 28, 2026 · 1,397 shared days**
 
 We compare one [strategy or portfolio per product](README.md#all-nine-products) using Pearson correlation of simulated daily trading P&L in USD. We match delivery dates from the latest start to the earliest end across all nine records. Each day has equal weight. We include recorded zero results and require complete daily records. The count below 0.20 uses the absolute values of unrounded correlations across the 36 unique pairs.
 
@@ -77,12 +77,12 @@ We compare one [strategy or portfolio per product](README.md#all-nine-products) 
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | ERCOT PTP | — | +0.51 | +0.07 | +0.02 | −0.01 | +0.05 | +0.01 | 0.00 | 0.00 |
 | ERCOT Virtual | +0.51 | — | +0.14 | 0.00 | +0.04 | +0.10 | +0.01 | +0.05 | +0.02 |
-| SPP | +0.07 | +0.14 | — | −0.02 | +0.01 | +0.16 | +0.04 | −0.01 | −0.06 |
+| SPP | +0.07 | +0.14 | — | −0.02 | +0.01 | +0.16 | +0.04 | 0.00 | −0.06 |
 | PJM Virtual | +0.02 | 0.00 | −0.02 | — | +0.36 | −0.04 | −0.03 | +0.01 | +0.11 |
 | PJM UTC | −0.01 | +0.04 | +0.01 | +0.36 | — | +0.04 | +0.01 | +0.07 | +0.11 |
 | MISO | +0.05 | +0.10 | +0.16 | −0.04 | +0.04 | — | +0.02 | +0.06 | −0.04 |
 | CAISO | +0.01 | +0.01 | +0.04 | −0.03 | +0.01 | +0.02 | — | +0.02 | −0.04 |
-| ISO-NE | 0.00 | +0.05 | −0.01 | +0.01 | +0.07 | +0.06 | +0.02 | — | +0.04 |
+| ISO-NE | 0.00 | +0.05 | 0.00 | +0.01 | +0.07 | +0.06 | +0.02 | — | +0.04 |
 | NYISO | 0.00 | +0.02 | −0.06 | +0.11 | +0.11 | −0.04 | −0.04 | +0.04 | — |
 
 The diagonal marks each product against itself. A positive value means the two results tended to move together. Low correlation can still coincide with losses on the same day. The product series use separate auctions for comparison and should not be added to estimate a combined account.
@@ -99,24 +99,24 @@ The diagonal marks each product against itself. A positive value means the two r
 | ISO-NE | Short | $1,639,242.68 |
 | NYISO | Short | $1,137,438.29 |
 
-We use separate funding for each market. These funding figures apply to the comparison ending December 27, 2026. Operating cash covers peak posted credit, unsettled obligations and declines in settled cash, with a $1 million planning floor per account. The reserve adds twice each account’s maximum trading drawdown. Cash and reserve estimates depend on history and could not have been known in advance.
+We use separate funding for each market. These funding figures apply to the comparison ending December 28, 2026. Operating cash covers peak posted credit, unsettled obligations and declines in settled cash, with a $1 million planning floor per account. The reserve adds twice each account’s maximum trading drawdown. Cash and reserve estimates depend on history and could not have been known in advance.
 
 ## Seven-market comparison
 
-The seven-market comparison starts on March 3, 2023, when all seven histories overlap. It ends on December 27, 2026. This separate window includes 1,396 days. The chart summarizes seven individual accounts, every three-market combination and the single seven-market group. Maximum drawdown ranged from 3.7% to 11.8% across the 35 trios. Comparisons use daily Pearson correlations in USD, with one account per market. A broader set of accounts requires more total funding. Low correlations can change during market stress.
+The seven-market comparison starts on March 3, 2023, when all seven histories overlap. It ends on December 28, 2026. This separate window includes 1,397 days. The chart summarizes seven individual accounts, every three-market combination and the single seven-market group. Maximum drawdown ranged from 3.7% to 11.8% across the 35 trios. Comparisons use daily Pearson correlations in USD, with one account per market. A broader set of accounts requires more total funding. Low correlations can change during market stress.
 
 ### Daily correlation by market
 
-Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **283 days**.
+Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **284 days**.
 
 | Market | ERCOT | SPP | PJM | MISO | CAISO | ISO-NE | NYISO |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | ERCOT | — | +0.07 | +0.01 | +0.05 | +0.01 | 0.00 | 0.00 |
-| SPP | +0.07 | — | -0.01 | +0.16 | +0.04 | -0.01 | -0.06 |
+| SPP | +0.07 | — | -0.01 | +0.16 | +0.04 | 0.00 | -0.06 |
 | PJM | +0.01 | -0.01 | — | -0.01 | -0.02 | +0.04 | +0.13 |
 | MISO | +0.05 | +0.16 | -0.01 | — | +0.02 | +0.06 | -0.04 |
 | CAISO | +0.01 | +0.04 | -0.02 | +0.02 | — | +0.02 | -0.04 |
-| ISO-NE | 0.00 | -0.01 | +0.04 | +0.06 | +0.02 | — | +0.04 |
+| ISO-NE | 0.00 | 0.00 | +0.04 | +0.06 | +0.02 | — | +0.04 |
 | NYISO | 0.00 | -0.06 | +0.13 | -0.04 | -0.04 | +0.04 | — |
 
 ## Data guide

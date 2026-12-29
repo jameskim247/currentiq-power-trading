@@ -32,25 +32,25 @@ Each link opens the selection used in the correlation chart. This comparison use
 | [PJM Virtual](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/README.md) | 2026-12-28 | [Balanced](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-virtual-track-record/blob/main/methodology.md) |
 | [PJM UTC](https://github.com/jameskim247/pjm-utc-track-record/blob/main/README.md) | 2026-12-28 | [Balanced](https://github.com/jameskim247/pjm-utc-track-record/blob/main/data/strategies/balanced/daily.csv) | [Brief](https://github.com/jameskim247/pjm-utc-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/pjm-utc-track-record/blob/main/methodology.md) |
 | [MISO](https://github.com/jameskim247/miso-track-record/blob/main/README.md) | 2026-12-28 | [Short](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/miso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/miso-track-record/blob/main/methodology.md) |
-| [CAISO](https://github.com/jameskim247/caiso-paper-track-record/blob/main/README.md) | 2026-12-27 | [Short](https://github.com/jameskim247/caiso-paper-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/caiso-paper-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/caiso-paper-track-record/blob/main/methodology.md) |
+| [CAISO](https://github.com/jameskim247/caiso-paper-track-record/blob/main/README.md) | 2026-12-28 | [Short](https://github.com/jameskim247/caiso-paper-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/caiso-paper-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/caiso-paper-track-record/blob/main/methodology.md) |
 | [ISO-NE](https://github.com/jameskim247/isone-track-record/blob/main/README.md) | 2026-12-28 | [Short](https://github.com/jameskim247/isone-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/isone-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/isone-track-record/blob/main/methodology.md) |
 | [NYISO](https://github.com/jameskim247/nyiso-track-record/blob/main/README.md) | 2026-12-28 | [Short](https://github.com/jameskim247/nyiso-track-record/blob/main/data/strategies/short/daily.csv) | [Brief](https://github.com/jameskim247/nyiso-track-record/blob/main/investor-brief.pdf) · [Methods](https://github.com/jameskim247/nyiso-track-record/blob/main/methodology.md) |
 
 ## Daily correlation by product
 
-**March 3, 2023 – December 27, 2026 · 1,396 shared days**
+**March 3, 2023 – December 28, 2026 · 1,397 shared days**
 
 **34 of 36 pairs** had a daily P&L correlation below 0.20 in absolute value. Within ERCOT, PTP and Virtual had a correlation of **+0.51**. Within PJM, Virtual and UTC were at **+0.36**.
 
 ![Daily P&L correlation across nine simulated products. The linked table gives every value.](assets/product-correlation.png)
 
-On **291 days**, five or more products lost money. Trading the products together can change fills, prices and funding needs.
+On **292 days**, five or more products lost money. Trading the products together can change fills, prices and funding needs.
 
 [View the table](methodology.md#product-correlations) · [Download correlations](data/product-correlation.csv) · [Download daily P&L](data/product-daily.csv)
 
 ## Drawdown across seven markets
 
-**March 3, 2023 – December 27, 2026 · 1,396 shared days**
+**March 3, 2023 – December 28, 2026 · 1,397 shared days**
 
 The median maximum drawdown was **8.8%** across individual accounts and **4.8%** across 35 three-market combinations. The full seven-market group had a **2.9%** drawdown. Each added market also increases total funding.
 
