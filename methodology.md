@@ -11,11 +11,11 @@ We add the three separately funded accounts on every shared delivery day. The co
 | Account | Modeled funding |
 |:---|---:|
 | [ERCOT PTP Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv) | $2,717,408.98 |
-| [SPP Virtual Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) | $4,106,467.02 |
-| [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) | $2,396,157.79 |
-| **Total** | **$9,220,033.79** |
+| [SPP Virtual Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) | $4,101,508.42 |
+| [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) | $2,396,127.40 |
+| **Total** | **$9,215,044.80** |
 
-Trading P&L of **$30,555,673.70** over 1,396 days gives **$7,989,126.72** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.65%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$483,468.27** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
+Trading P&L of **$30,570,924.81** over 1,396 days gives **$7,993,114.30** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.74%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$482,832.88** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
 
 ## Daily record checks
 
@@ -38,30 +38,30 @@ To reproduce an ID, take the lowercase hexadecimal SHA-256 of the UTF-8 JSON arr
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
-The latest shared window runs from January 1, 2023 through December 27, 2026. The simulated total was **$36,239,906.69** over 1,457 days.
+The latest shared window runs from January 1, 2023 through December 27, 2026. The simulated total was **$36,250,719.89** over 1,457 days.
 
 | Measure | Calculation | Result |
 |:---|:---|---:|
-| Annualized trading P&L | Total P&L × 365 ÷ 1,457 | $9,078,631.39 |
-| Annualized trading ROC | Annualized trading P&L ÷ $9,455,340.41 | 96.02% |
-| Maximum drawdown | Largest decline from a prior peak ÷ $9,455,340.41 | −4.53% |
+| Annualized trading P&L | Total P&L × 365 ÷ 1,457 | $9,081,340.26 |
+| Annualized trading ROC | Annualized trading P&L ÷ $9,450,381.81 | 96.09% |
+| Maximum drawdown | Largest decline from a prior peak ÷ $9,450,381.81 | −4.53% |
 
 | Account | Modeled capital through December 27, 2026 |
 |:---|---:|
 | ERCOT PTP Long + Short | $2,717,408.98 |
-| SPP Long + Short | $4,106,467.02 |
+| SPP Long + Short | $4,101,508.42 |
 | PJM Virtual Balanced + UTC Balanced | $2,631,464.41 |
-| **Total** | **$9,455,340.41** |
+| **Total** | **$9,450,381.81** |
 
-The largest decline from a previous peak, including an opening peak of zero, was $428,252.68. Each account has separate funding and uses its own peak operating cash, subject to a $1 million planning floor, plus twice its maximum trading drawdown. Funding uses only the common window. The full-period requirement would only be known afterward.
+The largest decline from a previous peak, including an opening peak of zero, was $428,252.57. Each account has separate funding and uses its own peak operating cash, subject to a $1 million planning floor, plus twice its maximum trading drawdown. Funding uses only the common window. The full-period requirement would only be known afterward.
 
 PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Balanced and UTC Balanced. We check the two filing categories separately. A host would need to confirm its own limits. The December 11, 2024 replay removes a terminated pricing node and restores prices for the other affected orders.
 
 ### Latest month for the PJM comparison
 
-From December 1, 2026 through December 27, 2026, the simulated result was **−$192,230.56**. ERCOT PTP contributed −$140,550.72, SPP −$109,006.07 and PJM $57,326.24.
+From December 1, 2026 through December 27, 2026, the simulated result was **−$192,194.81**. ERCOT PTP contributed −$140,550.72, SPP −$108,970.33 and PJM $57,326.24.
 
-The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable. For deliveries from December 30, 2026, the SPP and MISO models set explicit price limits and net opposing orders by account, location and hour before clearing. Earlier results and IDs are unchanged.
+The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable. The SPP and MISO records apply price limits and net opposing orders by account, location and hour. [Prior comparison](https://github.com/jameskim247/currentiq-power-trading/tree/a93c130ca24cfff88686435063555cddfb8155d8/data).
 
 ## Hosted trials
 
@@ -77,12 +77,12 @@ We compare one [strategy or portfolio per product](README.md#all-nine-products) 
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | ERCOT PTP | — | +0.51 | +0.07 | +0.02 | −0.01 | +0.05 | +0.01 | 0.00 | 0.00 |
 | ERCOT Virtual | +0.51 | — | +0.14 | 0.00 | +0.04 | +0.10 | +0.01 | +0.05 | +0.02 |
-| SPP | +0.07 | +0.14 | — | −0.02 | +0.01 | +0.16 | +0.04 | 0.00 | −0.06 |
+| SPP | +0.07 | +0.14 | — | −0.02 | +0.01 | +0.16 | +0.04 | −0.01 | −0.06 |
 | PJM Virtual | +0.02 | 0.00 | −0.02 | — | +0.36 | −0.04 | −0.03 | +0.01 | +0.11 |
 | PJM UTC | −0.01 | +0.04 | +0.01 | +0.36 | — | +0.04 | +0.01 | +0.07 | +0.11 |
 | MISO | +0.05 | +0.10 | +0.16 | −0.04 | +0.04 | — | +0.02 | +0.06 | −0.04 |
 | CAISO | +0.01 | +0.01 | +0.04 | −0.03 | +0.01 | +0.02 | — | +0.02 | −0.04 |
-| ISO-NE | 0.00 | +0.05 | 0.00 | +0.01 | +0.07 | +0.06 | +0.02 | — | +0.04 |
+| ISO-NE | 0.00 | +0.05 | −0.01 | +0.01 | +0.07 | +0.06 | +0.02 | — | +0.04 |
 | NYISO | 0.00 | +0.02 | −0.06 | +0.11 | +0.11 | −0.04 | −0.04 | +0.04 | — |
 
 The diagonal marks each product against itself. A positive value means the two results tended to move together. Low correlation can still coincide with losses on the same day. The product series use separate auctions for comparison and should not be added to estimate a combined account.
@@ -92,9 +92,9 @@ The diagonal marks each product against itself. A positive value means the two r
 | Market | Account | Modeled capital |
 |:---|:---|---:|
 | ERCOT | PTP Long + Short | $2,717,408.98 |
-| SPP | Long + Short | $4,106,467.02 |
+| SPP | Long + Short | $4,101,508.42 |
 | PJM | Virtual Balanced + UTC Balanced | $2,631,464.41 |
-| MISO | Short | $1,638,921.86 |
+| MISO | Short | $1,638,921.84 |
 | CAISO | Short | $1,374,512.88 |
 | ISO-NE | Short | $1,639,242.68 |
 | NYISO | Short | $1,137,438.29 |
@@ -112,11 +112,11 @@ Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost 
 | Market | ERCOT | SPP | PJM | MISO | CAISO | ISO-NE | NYISO |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | ERCOT | — | +0.07 | +0.01 | +0.05 | +0.01 | 0.00 | 0.00 |
-| SPP | +0.07 | — | -0.01 | +0.16 | +0.04 | 0.00 | -0.06 |
+| SPP | +0.07 | — | -0.01 | +0.16 | +0.04 | -0.01 | -0.06 |
 | PJM | +0.01 | -0.01 | — | -0.01 | -0.02 | +0.04 | +0.13 |
 | MISO | +0.05 | +0.16 | -0.01 | — | +0.02 | +0.06 | -0.04 |
 | CAISO | +0.01 | +0.04 | -0.02 | +0.02 | — | +0.02 | -0.04 |
-| ISO-NE | 0.00 | 0.00 | +0.04 | +0.06 | +0.02 | — | +0.04 |
+| ISO-NE | 0.00 | -0.01 | +0.04 | +0.06 | +0.02 | — | +0.04 |
 | NYISO | 0.00 | -0.06 | +0.13 | -0.04 | -0.04 | +0.04 | — |
 
 ## Data guide
