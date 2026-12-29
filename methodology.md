@@ -12,10 +12,10 @@ We add the three separately funded accounts on every shared delivery day. The co
 |:---|---:|
 | [ERCOT PTP Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv) | $2,717,408.98 |
 | [SPP Virtual Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) | $4,101,508.42 |
-| [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) | $2,396,127.40 |
-| **Total** | **$9,215,044.80** |
+| [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) | $2,397,324.52 |
+| **Total** | **$9,216,241.92** |
 
-Trading P&L of **$30,560,903.14** over 1,397 days gives **$7,984,774.26** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.65%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$482,832.88** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
+Trading P&L of **$30,567,827.86** over 1,397 days gives **$7,986,583.51** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.66%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$482,856.20** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
 
 ## Daily record checks
 
@@ -94,7 +94,7 @@ The diagonal marks each product against itself. A positive value means the two r
 | ERCOT | PTP Long + Short | $2,717,408.98 |
 | SPP | Long + Short | $4,101,508.42 |
 | PJM | Virtual Balanced + UTC Balanced | $2,631,464.41 |
-| MISO | Short | $1,638,921.84 |
+| MISO | Short | $1,637,600.76 |
 | CAISO | Short | $1,374,512.88 |
 | ISO-NE | Short | $1,639,242.68 |
 | NYISO | Short | $1,137,438.29 |

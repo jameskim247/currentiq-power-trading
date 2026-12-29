@@ -6,7 +6,7 @@
 
 | Annualized trading P&L | Annualized trading ROC | Maximum drawdown |
 |---:|---:|---:|
-| **$7.98M** | **86.6%** | **−5.24%** |
+| **$7.99M** | **86.7%** | **−5.24%** |
 
 The portfolio combines [ERCOT PTP Long + Short](https://github.com/jameskim247/ptp-track-record/blob/main/data/portfolios/long-short/daily.csv), [SPP Virtual Long + Short](https://github.com/jameskim247/spp-track-record/blob/main/data/portfolios/long-short/daily.csv) and [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) in three separately funded accounts.
 
