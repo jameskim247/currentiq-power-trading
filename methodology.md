@@ -6,7 +6,7 @@
 
 ## Featured portfolio
 
-We add the three separately funded accounts on every shared delivery day. The common window covers March 3, 2023 through December 28, 2026. We exclude ERCOT Virtual to avoid counting overlapping trades or assuming shared credit.
+We add the three separately funded accounts on every shared delivery day. The common window covers March 3, 2023 through December 29, 2026. We exclude ERCOT Virtual to avoid counting overlapping trades or assuming shared credit.
 
 | Account | Modeled funding |
 |:---|---:|
@@ -15,7 +15,7 @@ We add the three separately funded accounts on every shared delivery day. The co
 | [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) | $2,397,324.52 |
 | **Total** | **$9,216,241.92** |
 
-Trading P&L of **$30,568,087.65** over 1,397 days gives **$7,986,651.39** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.66%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$482,856.20** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
+Trading P&L of **$30,557,154.62** over 1,398 days gives **$7,978,084.00** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.57%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$482,856.20** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
 
 ## Daily record checks
 
