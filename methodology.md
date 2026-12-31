@@ -69,7 +69,7 @@ The $1 million operating floor is a planning convention. A smaller trial require
 
 ## Product correlations
 
-**March 3, 2023 – December 29, 2026 · 1,398 shared days**
+**March 3, 2023 – December 30, 2026 · 1,399 shared days**
 
 We compare one [strategy or portfolio per product](README.md#all-nine-products) using Pearson correlation of simulated daily trading P&L in USD. We match delivery dates from the latest start to the earliest end across all nine records. Each day has equal weight. We include recorded zero results and require complete daily records. The count below 0.20 uses the absolute values of unrounded correlations across the 36 unique pairs.
 
@@ -99,11 +99,11 @@ The diagonal marks each product against itself. A positive value means the two r
 | ISO-NE | Short | $1,639,242.68 |
 | NYISO | Short | $1,137,438.29 |
 
-We use separate funding for each market. These funding figures apply to the comparison ending December 29, 2026. Operating cash covers peak posted credit, unsettled obligations and declines in settled cash, with a $1 million planning floor per account. The reserve adds twice each account’s maximum trading drawdown. Cash and reserve estimates depend on history and could not have been known in advance.
+We use separate funding for each market. These funding figures apply to the comparison ending December 30, 2026. Operating cash covers peak posted credit, unsettled obligations and declines in settled cash, with a $1 million planning floor per account. The reserve adds twice each account’s maximum trading drawdown. Cash and reserve estimates depend on history and could not have been known in advance.
 
 ## Seven-market comparison
 
-The seven-market comparison starts on March 3, 2023, when all seven histories overlap. It ends on December 29, 2026. This separate window includes 1,398 days. The chart summarizes seven individual accounts, every three-market combination and the single seven-market group. Maximum drawdown ranged from 3.7% to 11.8% across the 35 trios. Comparisons use daily Pearson correlations in USD, with one account per market. A broader set of accounts requires more total funding. Low correlations can change during market stress.
+The seven-market comparison starts on March 3, 2023, when all seven histories overlap. It ends on December 30, 2026. This separate window includes 1,399 days. The chart summarizes seven individual accounts, every three-market combination and the single seven-market group. Maximum drawdown ranged from 3.7% to 11.8% across the 35 trios. Comparisons use daily Pearson correlations in USD, with one account per market. A broader set of accounts requires more total funding. Low correlations can change during market stress.
 
 ### Daily correlation by market
 
