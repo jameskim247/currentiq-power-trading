@@ -38,11 +38,11 @@ To reproduce an ID, take the lowercase hexadecimal SHA-256 of the UTF-8 JSON arr
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
-The latest shared window runs from January 1, 2023 through December 30, 2026. The simulated total was **$36,219,720.77** over 1,460 days.
+The latest shared window runs from January 1, 2023 through December 30, 2026. The simulated total was **$36,219,705.64** over 1,460 days.
 
 | Measure | Calculation | Result |
 |:---|:---|---:|
-| Annualized trading P&L | Total P&L × 365 ÷ 1,460 | $9,054,930.19 |
+| Annualized trading P&L | Total P&L × 365 ÷ 1,460 | $9,054,926.41 |
 | Annualized trading ROC | Annualized trading P&L ÷ $9,450,381.81 | 95.82% |
 | Maximum drawdown | Largest decline from a prior peak ÷ $9,450,381.81 | −4.53% |
 
@@ -59,7 +59,7 @@ PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Ba
 
 ### Latest month for the PJM comparison
 
-From December 1, 2026 through December 30, 2026, the simulated result was **−$223,193.94**. ERCOT PTP contributed −$116,683.08, SPP −$195,490.70 and PJM $88,979.84.
+From December 1, 2026 through December 30, 2026, the simulated result was **−$223,209.07**. ERCOT PTP contributed −$116,683.08, SPP −$195,490.70 and PJM $88,964.71.
 
 The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable.
 
