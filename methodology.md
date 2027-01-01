@@ -15,7 +15,7 @@ We add the three separately funded accounts on every shared delivery day. The co
 | [MISO Virtual Balanced](https://github.com/jameskim247/miso-track-record/blob/main/data/strategies/balanced/daily.csv) | $2,397,324.52 |
 | **Total** | **$9,216,241.92** |
 
-Trading P&L of **$30,504,332.69** over 1,399 days gives **$7,958,600.02** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.35%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$482,856.20** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
+Trading P&L of **$30,509,266.41** over 1,399 days gives **$7,959,887.23** per year using 365 days. Dividing that annual figure by the sum of each account’s full-record funding gives **86.37%** annual trading ROC. The largest decline from a running peak, including the opening zero balance, was **−$482,856.20** on June 24, 2025, or **−5.24%** of funding. The funding estimate uses observed history and can change as new information arrives.
 
 ## Daily record checks
 
@@ -38,12 +38,12 @@ To reproduce an ID, take the lowercase hexadecimal SHA-256 of the UTF-8 JSON arr
 
 The example combines ERCOT point-to-point trades, SPP virtual trades and one PJM account covering Virtual Balanced and UTC Balanced together. Each market uses its own capital. Multiple strategies in the same market enter the auction together, so their combined result can differ from the sum of the individual strategies.
 
-The latest shared window runs from January 1, 2023 through December 30, 2026. The simulated total was **$36,219,705.64** over 1,460 days.
+The latest shared window runs from January 1, 2023 through December 30, 2026. The simulated total was **$36,224,250.93** over 1,460 days.
 
 | Measure | Calculation | Result |
 |:---|:---|---:|
-| Annualized trading P&L | Total P&L × 365 ÷ 1,460 | $9,054,926.41 |
-| Annualized trading ROC | Annualized trading P&L ÷ $9,450,381.81 | 95.82% |
+| Annualized trading P&L | Total P&L × 365 ÷ 1,460 | $9,056,062.73 |
+| Annualized trading ROC | Annualized trading P&L ÷ $9,450,381.81 | 95.83% |
 | Maximum drawdown | Largest decline from a prior peak ÷ $9,450,381.81 | −4.53% |
 
 | Account | Modeled capital through December 30, 2026 |
@@ -59,7 +59,7 @@ PJM results use a [joint auction calculation](data/pjm-joint.csv) for Virtual Ba
 
 ### Latest month for the PJM comparison
 
-From December 1, 2026 through December 30, 2026, the simulated result was **−$223,209.07**. ERCOT PTP contributed −$116,683.08, SPP −$195,490.70 and PJM $88,964.71.
+From December 1, 2026 through December 30, 2026, the simulated result was **−$218,663.77**. ERCOT PTP contributed −$116,683.08, SPP −$190,940.50 and PJM $88,959.81.
 
 The latest figures include reconstructed orders and estimated market charges. PJM uses the most recent available administration rates when final rates are unavailable.
 
@@ -107,7 +107,7 @@ The seven-market comparison starts on March 3, 2023, when all seven histories ov
 
 ### Daily correlation by market
 
-Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **284 days**.
+Daily correlations ranged from **−0.06 to +0.16**. Four or more accounts lost money together on **283 days**.
 
 | Market | ERCOT | SPP | PJM | MISO | CAISO | ISO-NE | NYISO |
 |:---|---:|---:|---:|---:|---:|---:|---:|
